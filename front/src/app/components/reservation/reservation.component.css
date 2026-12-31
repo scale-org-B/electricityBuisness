@@ -1,0 +1,18 @@
+/* Reset component styles - Tailwind utilities used instead */
+:host {
+    display: block
+}
+
+/* Ensure readable, black text inside reservation component */
+/* Avoid forcing color globally; only ensure form controls show readable (dark) text */
+:host input,
+:host select,
+:host textarea,
+:host .form-control {
+    color: #000;
+}
+
+/* Buttons with inverse text should also be dark where appropriate */
+.bg-blue-600.text-inverse {
+    color: #000 !important;
+}
